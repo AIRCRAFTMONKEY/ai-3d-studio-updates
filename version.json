@@ -1,10 +1,10 @@
 {
-    "version":  "1.1.9",
-    "name":  "AI 3D Studio",
-    "release_date":  "2026-03-25",
-    "installer_url":  "https://github.com/AIRCRAFTMONKEY/ai-3d-studio-updates/releases/download/v1.1.9/AI_3D_Studio_Setup_v1.1.9.exe",
-    "release_notes_url":  "https://github.com/AIRCRAFTMONKEY/ai-3d-studio-updates/releases/tag/v1.1.9",
-    "release_notes":  "Fix: TTS no longer reads [Sound effect: ...] markers aloud. Fix: TTS no longer reads AI confidence footers aloud. Fix: all SFX sound effects in a response now play correctly (previously only the first effect was heard). Fix: SFX ambient/looping sounds now continue across the full response without stopping and restarting. Fix: TTS speaks after the full response completes for clear, reliable playback.",
-    "min_os":  "Windows 10",
-    "mandatory":  false
+    "version": "1.1.10",
+    "name": "AI 3D Studio",
+    "release_date": "2026-12-25",
+    "installer_url": "https://github.com/AIRCRAFTMONKEY/ai-3d-studio-updates/releases/download/v1.1.10/AI_3D_Studio_Setup_v1.1.10.exe",
+    "release_notes_url": "https://github.com/AIRCRAFTMONKEY/ai-3d-studio-updates/releases/tag/v1.1.10",
+    "release_notes": "Updates to AI chat and provider handling, mesh repair and conversion commands, and the 3D viewer. Fixes a shutdown crash during the startup knowledge check. Fresh installations include a smaller starter knowledge index based on the project README.",
+    "min_os": "Windows 10",
+    "mandatory": false
 }
